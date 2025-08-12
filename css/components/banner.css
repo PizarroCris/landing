@@ -1,0 +1,28 @@
+.banner {
+    background-image: url(../../images/background.png);
+    background-size: cover;
+    background-position: center;
+    padding: 200px;
+}
+
+.banner h1 {
+    color: white;
+}
+
+.banner p {
+    color: white;
+    opacity: 0.7;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #1EDD88;
+    padding: 16px 36px;
+    border-radius: 50px;
+    color: white;
+}
